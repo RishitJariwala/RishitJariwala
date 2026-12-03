@@ -1,6 +1,6 @@
 {
   "username": "RishitJariwala",
-  "fetched_at": "2026-12-02T02:57:54.478495Z",
+  "fetched_at": "2026-12-03T07:20:19.033091Z",
   "days": [
     {
       "date": "2025-11-30",
@@ -1582,6 +1582,12 @@
     },
     {
       "date": "2026-11-26",
+      "count": 0,
+      "level": 0,
+      "weekday": 4
+    },
+    {
+      "date": "2026-12-03",
       "count": 0,
       "level": 0,
       "weekday": 4
@@ -4534,7 +4540,12 @@
         "level": 0,
         "weekday": 3
       },
-      null,
+      {
+        "date": "2026-12-03",
+        "count": 0,
+        "level": 0,
+        "weekday": 4
+      },
       null,
       null
     ]
@@ -4566,5 +4577,5 @@
   },
   "average_daily": 0.1,
   "active_days": 12,
-  "inactive_days": 356
+  "inactive_days": 357
 }
