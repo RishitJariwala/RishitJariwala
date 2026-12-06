@@ -1,13 +1,7 @@
 {
   "username": "RishitJariwala",
-  "fetched_at": "2026-12-05T15:45:17.367827Z",
+  "fetched_at": "2026-12-06T15:39:38.934570Z",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0,
-      "weekday": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -321,10 +315,10 @@
       "weekday": 0
     },
     {
-      "date": "2025-12-01",
+      "date": "2026-12-06",
       "count": 0,
       "level": 0,
-      "weekday": 1
+      "weekday": 0
     },
     {
       "date": "2025-12-08",
@@ -639,12 +633,6 @@
       "weekday": 1
     },
     {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0,
-      "weekday": 2
-    },
-    {
       "date": "2025-12-09",
       "count": 0,
       "level": 0,
@@ -955,12 +943,6 @@
       "count": 0,
       "level": 0,
       "weekday": 2
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0,
-      "weekday": 3
     },
     {
       "date": "2025-12-10",
@@ -1275,12 +1257,6 @@
       "weekday": 3
     },
     {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0,
-      "weekday": 4
-    },
-    {
       "date": "2025-12-11",
       "count": 0,
       "level": 0,
@@ -1593,12 +1569,6 @@
       "weekday": 4
     },
     {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0,
-      "weekday": 5
-    },
-    {
       "date": "2025-12-12",
       "count": 0,
       "level": 0,
@@ -1909,12 +1879,6 @@
       "count": 0,
       "level": 0,
       "weekday": 5
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0,
-      "weekday": 6
     },
     {
       "date": "2025-12-13",
@@ -2232,7 +2196,7 @@
   "weeks": [
     [
       {
-        "date": "2025-11-30",
+        "date": "2025-12-07",
         "count": 0,
         "level": 0,
         "weekday": 0
@@ -2243,50 +2207,6 @@
       null,
       null,
       null
-    ],
-    [
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "level": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "level": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "level": 0,
-        "weekday": 6
-      }
     ],
     [
       {
@@ -4533,7 +4453,12 @@
       }
     ],
     [
-      null,
+      {
+        "date": "2026-12-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
       {
         "date": "2026-11-30",
         "count": 0,
@@ -4576,7 +4501,6 @@
   "longest_streak": 5,
   "yearly_total": 52,
   "monthly_totals": {
-    "2025-11": 0,
     "2025-12": 0,
     "2026-01": 0,
     "2026-02": 0,
@@ -4599,5 +4523,5 @@
   },
   "average_daily": 0.1,
   "active_days": 12,
-  "inactive_days": 359
+  "inactive_days": 353
 }
